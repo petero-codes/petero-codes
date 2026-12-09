@@ -1,7 +1,7 @@
 # Peter Njuguna
 
 **Python Backend Developer | Full-Stack Engineer | AI Evaluation Specialist**  
-Nairobi, Kenya • [Portfolio](https://iam-petero.vercel.app/) • [LinkedIn](https://www.linkedin.com/in/peter-njuguna-13b00a411) • [GitHub](https://github.com/petero-codes) • [Email](mailto:waynelulu6@gmail.com)
+Nairobi, Kenya • [Portfolio](https://iam-petero.vercel.app/) • [GitHub](https://github.com/petero-codes) • [Email](mailto:waynelulu6@gmail.com)
 
 ---
 
